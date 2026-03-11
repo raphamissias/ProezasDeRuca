@@ -1,0 +1,23 @@
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: none;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+.contact-btn {
+  font-weight: 600;
+  color: var(--color-grey-700);
+  background-color: #FF0000;
+}
+
+.contact-btn img {
+  height: 1rem;
+}

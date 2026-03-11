@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/index.css" />
+    <link rel="stylesheet" href="src/styles/globalStyles.css" />
+    <link rel="stylesheet" href="src/styles/button.css" />
+    <link rel="stylesheet" href="src/styles/animations.css" />
+    <title>Proezas de Ruca</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img class="logo" src="src/assets/icons/logo_50px.png" alt="" />
+        <button class="contact-btn">
+          <img src="src/assets/icons/ifood.png" alt="ifood" />
+          <p>Faça já o seu pedido</p>
+        </button>
+      </nav>
+    </header>
+    <main>
+      <section class="presentation fade-section">
+        <div class="presentation-text-wrapper">
+          <div class="presentation-text">
+            <h1>
+              O que você está
+              <span class="presentation-highlight">comemorando</span> hoje?
+            </h1>
+            <p>
+              Aniversário? Reunião em família? Uma terça-feira comum? Fazemos de
+              cada momento uma ocasião especial.
+            </p>
+          </div>
+          <button class="contact-btn">
+            <img src="src/assets/icons/ifood.png" alt="ifood" />
+            Faça já o seu pedido
+          </button>
+        </div>
+        <div class="presentation-img-wrapper">
+          <div class="blob"></div>
+
+          <div class="img-float">
+            <img class="slide active" src="src/assets/images/cake.png" />
+            <img class="slide" src="src/assets/images/sonhos.png" />
+            <img class="slide" src="src/assets/images/frios.png" />
+            <img class="slide" src="src/assets/images/cinnamon_roll.png" />
+          </div>
+
+          <div class="dots">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+        <div class="sugar-particles">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="section-fade"></div>
+      </section>
+      <section class="products fade-section">
+        <h1>Conheça os nossos <span class="primary-text">produtos</span></h1>
+        <ul class="products-list"></ul>
+      </section>
+      <section class="hero fade-section">
+        <video autoplay muted loop>
+          <source src="./src/assets/images/coffee_hero.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-content">
+          <h1>
+            Preparado com <span class="hero-highlight">amor</span>
+            e delicadeza
+          </h1>
+          <p>
+            Receitas selecionadas e preparadas artesanalmente para entregar
+            sabores e momentos marcantes.
+          </p>
+        </div>
+      </section>
+      <section class="contact fade-section">
+        <div class="contact-container">
+          <div>
+            <h1>Deseja fazer seu pedido?</h1>
+            <p>Entre em contato conosco por alguma de nossas redes!</p>
+          </div>
+          <div class="button-wrapper">
+            <button class="contact-btn">
+              <img src="./src/assets/icons/ifood.png" alt="IFood" />
+              IFood
+            </button>
+            <button class="contact-btn">
+              <img src="./src/assets/icons/whats.png" alt="WhatsApp" />
+              WhatsApp
+            </button>
+          </div>
+        </div>
+      </section>
+      <footer><div></div></footer>
+    </main>
+  </body>
+  <script src="./src/animations.js"></script>
+  <script src="./src/products.js"></script>
+</html>
