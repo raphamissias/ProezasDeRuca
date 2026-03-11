@@ -45,3 +45,11 @@ const observer = new IntersectionObserver(
 );
 
 sections.forEach((section) => observer.observe(section));
+
+document.addEventListener("DOMContentLoaded", () => {
+  const video = document.querySelector(".hero video");
+  if (video) {
+    video.muted = true;
+    video.play();
+  }
+});
