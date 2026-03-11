@@ -297,14 +297,28 @@ footer div {
   }
 
   .presentation {
+    height: 110vh;
     flex-direction: column-reverse;
+    align-items: center;
     justify-content: center;
-    padding: 2rem 0 0;
+    padding: 0;
+  }
+
+  .presentation-text h1 {
+    font-size: 2rem;
+  }
+
+  .presentation-text p {
+    font-size: 14px;
+  }
+
+  .presentation-text-wrapper {
+    gap: 1rem;
   }
 
   .presentation-img-wrapper {
+    height: 48vh;
     width: 100%;
-    height: 100vw;
   }
 
   .dots {
@@ -312,9 +326,13 @@ footer div {
     bottom: -1rem;
   }
 
-  #presentation-img {
-    width: 100%;
-    height: 70vw;
+  .products {
+    padding-top: -1rem;
+    scroll-margin-top: 40px;
+  }
+
+  .products h1 {
+    padding-top: 1rem;
   }
 
   .hero video {
